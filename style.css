@@ -1,0 +1,411 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+li {
+    list-style: none;
+}
+
+img {
+    width: 100%;
+    max-width: 100%;
+}
+
+body {
+    background-color: #FCF6EF;
+    color: #000000;
+}
+
+.orange {
+    color: #E7630A;
+}
+
+/* ------------ Navbar CSS ---------------- */
+
+header,
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+nav,
+.nav-left,
+.nav-user {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav {
+    padding: 30px 40px;
+    border: 1px solid #F4ECE6;
+    border-radius: 20px;
+}
+
+.nav-left {
+    gap: 100px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -1px;
+}
+
+.nav-list {
+    display: flex;
+    font-weight: 500;
+    gap: 80px;
+}
+
+.nav-user {
+    gap: 40px;
+    font-size: 25px;
+}
+
+/* -------- Hero Section CSS ------------- */
+
+.hero-section {
+    display: flex;
+    align-items: center;
+    padding: 0 45px;
+}
+
+/* ---------- Hero Left Side CSS ------------ */
+
+.new-tag {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.hero-left-side h1 {
+    font-size: 60px;
+    font-weight: 600;
+    line-height: 60px;
+    margin: 15px 0;
+    width: 300px;
+}
+
+.amount {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.description {
+    border-top: 2px solid #e2deda;
+    margin-top: 15px;
+    width: 230px;
+}
+
+.description h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 20px 0 10px 0;
+}
+
+.hero-left-side p {
+    font-size: 12px;
+    line-height: 25px;
+}
+
+.description div {
+    display: flex;
+    align-items: center;
+}
+
+.description h4 {
+    font-weight: 500;
+}
+
+.description h3 {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.read-more i {
+    margin-left: 10px;
+}
+
+.description i {
+    font-size: 25px;
+}
+
+.read-more {
+    padding: 20px 0;
+}
+
+.description div:nth-of-type(2) {
+    border-bottom: 1px solid #e2deda;
+    border-top: 1px solid #e2deda;
+    justify-content: space-between;
+    padding: 25px 0;
+}
+
+.description div:nth-of-type(3) {
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+/* --------- Hero Section Middle CSS ---------- */
+
+.hero-middle img {
+    width: 100%;
+    max-width: 800px;
+    filter: drop-shadow(0px 20px 30px rgba(0, 0, 0, 0.533));
+}
+
+/* -------- Hero Section Right CSS ------------ */
+
+.size-box h2 {
+    font-size: 25px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.sizes {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+
+.sizes div:nth-of-type(n) {
+    background-color: #F6EEE8;
+    width: 50px;
+    height: 45px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.sizes div:nth-of-type(2) {
+    background-color: #E7630A;
+    color: white;
+}
+
+.size-box h3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e2deda;
+}
+
+.size-box h3 i {
+    font-size: 25px;
+}
+
+.color-box {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.color-box h2 {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.diff-colors {
+    display: flex;
+    flex-wrap: wrap;
+    width: 240px;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.color1 img {
+    background-color: #F3EDE9;
+}
+
+.color2 img,
+.color3 img,
+.color4 img {
+    object-fit: cover;
+    background-color: #c9c4c3;
+}
+
+.diff-colors h4 {
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.diff-colors img {
+    width: 110px;
+    height: 110px;
+    border: 1px solid red;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.add-cart-box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.add-cart-box button {
+    background-color: transparent;
+    border-radius: 30px;
+    padding: 15px 20px;
+}
+
+.add-cart-box i {
+    font-size: 20px;
+    vertical-align: middle;
+}
+
+.add-cart-box button:nth-of-type(1) {
+    border: 1px solid #e2deda;
+    font-weight: 600;
+}
+
+.add-cart-box button:nth-of-type(2) {
+    background-color: #E7630A;
+    color: white;
+    border: none;
+    font-size: 20px;
+}
+
+.add-cart-box button:nth-of-type(1) i {
+    margin-right: 20px;
+}
+
+.add-cart-box button:nth-of-type(2) i {
+    margin-left: 20px;
+}
+
+/* ---------- Qualities Section CSS ----------- */
+
+.qualities {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    color: #6b6866;
+    padding: 20px 0;
+}
+
+.quality {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.qualities i {
+    font-size: 30px;
+}
+
+/* ---------- Features Section CSS ------------ */
+
+.feature-box {
+    background-color: #F7EFE9;
+    border: 2px solid #EEE6E0;
+    padding: 20px 40px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.feature img {
+    width: 160px;
+    height: 200px;
+    border-radius: 20px;
+    flex-shrink: 0;
+    object-fit: cover;
+}
+
+.feature {
+    display: flex;
+    gap: 20px;
+}
+
+.feature-text h2 span {
+    display: block;
+}
+
+.feature-text h2 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.feature-text p {
+    font-size: 12px;
+}
+
+/* ------- About Jacktet Section ---------- */
+
+.about-jacket {
+    background-color: #F7EFE9;
+    border: 2px solid #EEE6E0;
+    border-radius: 20px;
+    padding: 20px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.premium-fabric,
+.thermal-protection,
+.designed,
+.limited-edition {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    width: 100%;
+
+}
+
+.premium-fabric i,
+.thermal-protection i,
+.designed i,
+.limited-edition i {
+    font-size: 40px;
+}
+
+.premium-fabric h3,
+.thermal-protection h3,
+.designed h3,
+.limited-edition h3 {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.premium-fabric p {
+    font-size: 12px;
+    color: #6b6866;
+}
+
+.thermal-protection {
+    border-left: 2px solid #EEE6E0;
+    border-right: 2px solid #EEE6E0;
+}
+
+.designed {
+    border-right: 2px solid #EEE6E0;
+}
